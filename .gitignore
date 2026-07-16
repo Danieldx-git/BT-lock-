@@ -1,0 +1,11 @@
+# Config sensible — ne jamais publier ton code/mot de passe
+config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
